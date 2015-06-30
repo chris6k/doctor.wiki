@@ -14,130 +14,127 @@
 
 * 医生|护士(**doctor**)
 
-    {
-        id: ID,
-        name: 姓名
-        username: 用户名,
-        password: 密码,
-        nurse_name: 护士名,
-        nurse_id: 护士ID,
-        hospital:  医院,
-        type: 账户类型 [doctor|nurse]
-        wx_id: 微信ID,
-        title: 头衔,
-        avatar: 头像
-        status: 是否可用[t|f]
-    });
+    	{
+        	id: ID,
+        	name: 姓名
+        	username: 用户名,
+        	password: 密码,
+        	nurse_name: 护士名,
+        	nurse_id: 护士ID,
+        	hospital:  医院,
+        	type: 账户类型 [doctor|nurse]
+        	wx_id: 微信ID,
+        	title: 头衔,
+        	avatar: 头像
+        	status: 是否可用[t|f]
+    	});
 
 
 
 * 病人信息(**sick**)
 
-    {
-        id: ID,
-        name:姓名,
-        age: 年龄,
-        gender: 性别[男|女]
-        username: 用户名,
-        password: 密码, 
-        bed_id: 床号,
-        doctor_name: 医生名字,
-        nurse_name: 护士名字,
-        doctor_id: 医生ID, 
-        nurse_id: 护士ID，
-        qr_code: 床头卡,
-        care_level: 护理级别,
-        operate_type: 手术类型,
-        in_day: 入院时间,
-        out_day: 出院时间,
-        wx_id: 微信ID,
-        status: 是否可用[t|f],
-        drug_s: 推荐药数量,
-        drug_f: 禁忌药数量
-    }
+    	{
+        	id: ID,
+        	name:姓名,
+        	age: 年龄,
+        	gender: 性别[男|女]
+        	username: 用户名,
+        	password: 密码, 
+        	bed_id: 床号,
+        	doctor_name: 医生名字,
+        	nurse_name: 护士名字,
+        	doctor_id: 医生ID, 
+        	nurse_id: 护士ID，
+        	qr_code: 床头卡,
+        	care_level: 护理级别,
+        	operate_type: 手术类型,
+        	in_day: 入院时间,
+        	out_day: 出院时间,
+        	wx_id: 微信ID,
+        	status: 是否可用[t|f],
+        	drug_s: 推荐药数量,
+        	drug_f: 禁忌药数量
+    	}
 
 
 * 病人用药(**sickdrug**)
 
-    {
-        sick_id: 药物ID,
-        drug_name: 药物名称,
-        drug_type: 药物分类,
-        type: 用药建议,//s-建议 f-禁忌 c-慎用
-        drug_reason: 用药理由
-    }
+    	{
+        	sick_id: 药物ID,
+        	drug_name: 药物名称,
+        	drug_type: 药物分类,
+        	type: 用药建议,//s-建议 f-禁忌 c-慎用
+        	drug_reason: 用药理由
+    	}
 
 
 
 * 病人量表信息(**sickstatus**)
 
-    {
-        sick_id:病人ID,
-        table_type: 量表类型,
-        value: 量表，
-        result：结论
-    }
+    	{
+        	sick_id:病人ID,
+        	table_type: 量表类型,
+        	value: 量表，
+        	result：结论
+    	}
 
 
 * 量表(**checktable**)
 
-    {
-        table_type: 量表类型,
-        value: 量表
-    }
+    	{
+        	table_type: 量表类型,
+        	value: 量表
+    	}
 
 
 * 查房信息(**sickcheck**)
 
-    {
-        sick_id: 病人ID,
-        doctor_id: 医生ID,
-        day:日期,
-        description: 描述,
-        title: 标题,
-        pics: 图片[数组]
-    }
+    	{
+        	sick_id: 病人ID,
+        	doctor_id: 医生ID,
+        	day:日期,
+        	description: 描述,
+        	title: 标题,
+        	pics: 图片[数组]
+    	}
 
 
 
 * 病人回访(**sickreview**)
 
-    {
-        sick_id: 病人ID,
-        doctor_id: 医生ID,
-        day:日期,
-        description: 描述,
-        title: 标题,
-        pics: 图片[数组]
-    }
+        {
+        	sick_id: 病人ID,
+        	doctor_id: 医生ID,
+        	day:日期,
+        	description: 描述,
+        	title: 标题,
+        	pics: 图片[数组]
+        }
 
 
 * 消息(**message**)
 
-***
-    {
-        session_id: 会话ID,
-        day: 日期,
-        title: 标题,
-        content: 内容,
-        pics: 图片,
-        speaker: 姓名,
-        speaker_id: ID
-    }
-***
+    	{
+        	session_id: 会话ID,
+        	day: 日期,
+        	title: 标题,
+        	content: 内容,
+        	pics: 图片,
+        	speaker: 姓名,
+        	speaker_id: ID
+    	}
 
 
 * 会话(**message_session**)
 
-***
-    {
-        day: 时间,
-        status: 会话状态,//d-- 删除 n-- 正常
-        doctor_id: 医生ID,
-        sick_id: 病人ID,
-        message: 病人的问题(message格式)
-    }
-***
+
+        {
+        	day: 时间,
+        	status: 会话状态,//d-- 删除 n-- 正常
+        	doctor_id: 医生ID,
+        	sick_id: 病人ID,
+        	message: 病人的问题(message格式)
+        }
 
 # 接口列表
 
