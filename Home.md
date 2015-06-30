@@ -14,7 +14,6 @@
 
 * 医生|护士(**doctor**)
 
-***
     {
         id: ID,
         name: 姓名
@@ -34,7 +33,6 @@
 
 * 病人信息(**sick**)
 
-***
     {
         id: ID,
         name:姓名,
@@ -61,7 +59,6 @@
 
 * 病人用药(**sickdrug**)
 
-***
     {
         sick_id: 药物ID,
         drug_name: 药物名称,
@@ -74,7 +71,6 @@
 
 * 病人量表信息(**sickstatus**)
 
-***
     {
         sick_id:病人ID,
         table_type: 量表类型,
@@ -85,7 +81,6 @@
 
 * 量表(**checktable**)
 
-***
     {
         table_type: 量表类型,
         value: 量表
@@ -94,7 +89,6 @@
 
 * 查房信息(**sickcheck**)
 
-***
     {
         sick_id: 病人ID,
         doctor_id: 医生ID,
@@ -108,7 +102,6 @@
 
 * 病人回访(**sickreview**)
 
-***
     {
         sick_id: 病人ID,
         doctor_id: 医生ID,
@@ -121,7 +114,6 @@
 
 * 消息(**message**)
  
-***
     {
         session_id: 会话ID,
         day: 日期,
@@ -135,7 +127,6 @@
 
 * 会话(**message_session**)
 
-***
     {
         day: 时间,
         status: 会话状态,//d-- 删除 n-- 正常
@@ -151,16 +142,26 @@
 |------ |------ |-------|--------|------|
 
 |Post	|/user/login	|username,password,type[doctor|sick],wx_id	|sick/doctor	|登录|
+|------ |------ |-------|--------|------|
 
 |Post	|/user/reg	|username,password,doctor_name,bed_no,wx_id	|sick	|注册|
+|------ |------ |-------|--------|------|
 |Get	|/doctor/out_sicks	doctor_id	|list[sick]|	待随访病人|
+|------ |------ |-------|--------|------|
 |Get	|/doctor/sicks	|doctor_id|list[sick]|所有病人|
+|------ |------ |-------|--------|------|
 |Post	|/doctor/check	|sick_id, doctor_id, description|redirect|查房|
+|------ |------ |-------|--------|------|
 |Post	|/doctor/out_check	|sick_id, doctor_id, description|redirect|随访|
+|------ |------ |-------|--------|------|
 |get	|/sick/sickstatus	|type, sick_id|sickstatus|用户某张量表信息|
+|------ |------ |-------|--------|------|
 |Get	|/sick/info|id|sick |根据id获取病人信息|
+|------ |------ |-------|--------|------|
 |Post	|/sick/create	|sick	|空|	创建病人信息|
+|------ |------ |-------|--------|------|
 |Get	|/sick/sickdrug	|sick_id	|list[sickdrug]	|获取病人药物推荐、禁忌列表|
+|------ |------ |-------|--------|------|
 |post	|/answer/speak	|session(可缺省)， sick_id,doctor_id,name,
 title, content，pics|redirect|提问、回答|
 
