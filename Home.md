@@ -113,7 +113,8 @@
 
 
 * 消息(**message**)
- 
+
+***
     {
         session_id: 会话ID,
         day: 日期,
@@ -123,10 +124,12 @@
         speaker: 姓名,
         speaker_id: ID
     }
+***
 
 
 * 会话(**message_session**)
 
+***
     {
         day: 时间,
         status: 会话状态,//d-- 删除 n-- 正常
@@ -134,34 +137,23 @@
         sick_id: 病人ID,
         message: 病人的问题(message格式)
     }
-
+***
 
 # 接口列表
 
 |请求类型|	路径|	参数|	返回值|	说明|
 |------ |------ |-------|--------|------|
-
-|Post	|/user/login	|username,password,type[doctor|sick],wx_id	|sick/doctor	|登录|
-|------ |------ |-------|--------|------|
-
+|Post	|/user/login	|username,password,type[doctor|sick],wx_id|sick/doctor|doctor|登录|
+|Get|sick/doctor|sick_id|doctor	|获取某个病人的医生信息|
 |Post	|/user/reg	|username,password,doctor_name,bed_no,wx_id	|sick	|注册|
-|------ |------ |-------|--------|------|
 |Get	|/doctor/out_sicks	doctor_id	|list[sick]|	待随访病人|
-|------ |------ |-------|--------|------|
 |Get	|/doctor/sicks	|doctor_id|list[sick]|所有病人|
-|------ |------ |-------|--------|------|
 |Post	|/doctor/check	|sick_id, doctor_id, description|redirect|查房|
-|------ |------ |-------|--------|------|
 |Post	|/doctor/out_check	|sick_id, doctor_id, description|redirect|随访|
-|------ |------ |-------|--------|------|
 |get	|/sick/sickstatus	|type, sick_id|sickstatus|用户某张量表信息|
-|------ |------ |-------|--------|------|
 |Get	|/sick/info|id|sick |根据id获取病人信息|
-|------ |------ |-------|--------|------|
 |Post	|/sick/create	|sick	|空|	创建病人信息|
-|------ |------ |-------|--------|------|
 |Get	|/sick/sickdrug	|sick_id	|list[sickdrug]	|获取病人药物推荐、禁忌列表|
-|------ |------ |-------|--------|------|
 |post	|/answer/speak	|session(可缺省)， sick_id,doctor_id,name,
 title, content，pics|redirect|提问、回答|
 
