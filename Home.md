@@ -134,6 +134,23 @@
         	doctor_id: 医生ID,
         	sick_id: 病人ID,
         	message: 病人的问题(message格式)
+        }        
+        
+* 医院(**hospital**) 
+     
+        {
+           name:医院名
+        }
+     
+* 医院医生(**hospital_doctor**)
+    
+        {
+           name:医院名，
+           area:病区,
+           room:科室,
+           bed_id:床号,
+           doctor_id:医生id，
+           doctor_name:医生名
         }
 
 # 接口列表
@@ -142,12 +159,14 @@
 |------ |------ |-------|--------|------|
 |Post	|/user/login	|username,password,type[doctor|sick],wx_id|sick/doctor|doctor|登录|
 |Get|sick/doctor|sick_id|doctor	|获取某个病人的医生信息|
-|Post	|/user/reg	|username,password,doctor_name,bed_no,wx_id	|sick	|注册|
+|Post	|/user/reg	|username,password,doctor_id,wx_id	|sick	|注册|
 |Get	|/doctor/out_sicks	doctor_id	|list[sick]|	待随访病人|
 |Get	|/doctor/sicks	|doctor_id|list[sick]|所有病人|
 |Post	|/doctor/check	|sick_id, doctor_id, description|redirect|查房|
 |Post	|/doctor/out_check	|sick_id, doctor_id, description|redirect|随访|
 |get	|/sick/sickstatus	|type, sick_id|sickstatus|用户某张量表信息|
+|Get	|/doctor/hospital	|无|list[hospital]|所有医院|
+|Get	|/doctor/hospitalDoctor	|name|list[hospital_doctor]|医院内医生信息|
 |Get	|/sick/info|id|sick |根据id获取病人信息|
 |Post	|/sick/create	|sick	|空|	创建病人信息|
 |Get	|/sick/sickdrug	|sick_id	|list[sickdrug]	|获取病人药物推荐、禁忌列表|
