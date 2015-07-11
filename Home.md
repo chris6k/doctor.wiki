@@ -148,7 +148,6 @@
            name:医院名，
            area:病区,
            room:科室,
-           bed_id:床号,
            doctor_id:医生id，
            doctor_name:医生名
         }
@@ -159,7 +158,7 @@
 |------ |------ |-------|--------|------|
 |Post	|/user/login	|username,password,type[doctor|sick],wx_id|sick/doctor|doctor|登录|
 |Get|sick/doctor|sick_id|doctor	|获取某个病人的医生信息|
-|Post	|/user/reg	|username,password,doctor_id,wx_id	|sick	|注册|
+|Post	|/user/reg	|username,password,doctor_id,bed_no,wx_id	|sick	|注册|
 |Get	|/doctor/out_sicks	doctor_id	|list[sick]|	待随访病人|
 |Get	|/doctor/sicks	|doctor_id|list[sick]|所有病人|
 |Post	|/doctor/check	|sick_id, doctor_id, description|redirect|查房|
