@@ -152,6 +152,22 @@
            doctor_name:医生名
         }
 
+* 量表结构
+       
+        {
+           title:量表标题，
+           summary:量表摘要,
+           items:[{
+               title:单项标题（必须有）,
+               summary:单项描述（如果有）, 
+               type:radio|checkbox|input（类型，对应选择，是非，输入）, 
+               keys:[{key:键名,value:值},{key:键名,value:值},...]（如果是输入则为空，如果是选择但是不计分，则value为空，如果计分，则value存放的是key对应的值, 
+               value:[key,key,key](用户选择的key的数组，如果是text类型，则为字符串),
+               scored:true|false(是否计算分数),
+               checkedStyle:none|dot|custom //选中后显示的类型，默认为none, 需要显示点的用dot，以后如果还有更奇怪的规则可以传入一个key:value的规则表.
+},...]
+        }
+
 # 接口列表
 
 |请求类型|	路径|	参数|	返回值|	说明|
