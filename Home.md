@@ -179,11 +179,12 @@
 |Get	|/doctor/sicks	|doctor_id|list[sick]|所有病人|
 |Post	|/doctor/check	|sick_id, doctor_id, description|redirect|查房|
 |Post	|/doctor/out_check	|sick_id, doctor_id, description|redirect|随访|
-|get	|/sick/sickstatus	|type, sick_id|sickstatus|用户某张量表信息|
+|Get	|/sick/sickstatus	|table_type, sick_id|sickstatus|用户某张量表信息|
+|Post	|/sick/savestatus	|table_type, sick_id, table|sick_status|保存的结果|
 |Get	|/doctor/hospital	|无|list[hospital]|所有医院|
 |Get	|/doctor/hospitalDoctor	|name|list[hospital_doctor]|医院内医生信息|
 |Get	|/sick/info|id|sick |根据id获取病人信息|
 |Post	|/sick/create	|sick	|空|	创建病人信息|
 |Get	|/sick/sickdrug	|sick_id	|list[sickdrug]	|获取病人药物推荐、禁忌列表|
-|post	|/answer/speak	|session(可缺省)， sick_id,doctor_id,name,title, content，pics|redirect|提问、回答|
+|Post	|/answer/speak	|session(可缺省)， sick_id,doctor_id,name,title, content，pics|redirect|提问、回答|
 
