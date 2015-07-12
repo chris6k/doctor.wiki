@@ -165,7 +165,7 @@
                value:[key,key,key](用户选择的key的数组，如果是text类型，则为字符串),
                scored:true|false(是否计算分数),
                checkedStyle:none|dot|custom //选中后显示的类型，默认为none, 需要显示点的用dot，以后如果还有更奇怪的规则可以传入一个key:value的规则表.
-},...]
+           },...]
         }
 
 # 接口列表
