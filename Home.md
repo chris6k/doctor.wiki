@@ -72,10 +72,11 @@
 * 病人量表信息(**sickstatus**)
 
     	{
-        	sick_id:病人ID,
-        	table_type: 量表类型,
-        	value: 量表，
-        	result：结论
+            sick_id: 病人ID
+            table_type: 表格类型
+            value: 表格
+            score:总得分
+            level:级别
     	}
 
 
