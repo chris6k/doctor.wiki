@@ -176,7 +176,7 @@
 
 |请求类型|	路径|	参数|	返回值|	说明|
 |------ |------ |-------|--------|------|
-|Post	|/user/login	|username,password,type[doctor|sick],wx_id|sick/doctor|doctor|登录|
+|Post	|/user/login	|username,password,type[doctor/sick],wx_id|sick/doctor|登录|
 |Get|sick/doctor|sick_id|doctor	|获取某个病人的医生信息|
 |Post	|/user/reg	|name,username,password,doctor_id,bed_no,wx_id	|sick	|注册|
 |Get	|/doctor/out_sicks	doctor_id	|list[sick]|	待随访病人|
