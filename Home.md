@@ -164,7 +164,10 @@
                keys:[{key:键名,value:值},{key:键名,value:值},...]（如果是输入则为空，如果是选择但是不计分，则value为空，如果计分，则value存放的是key对应的值, 
                value:[key,key,key](用户选择的key的数组，如果是text类型，则为字符串),
                scored:true|false(是否计算分数),
-               checkedStyle:none|dot|custom //选中后显示的类型，默认为none, 需要显示点的用dot，以后如果还有更奇怪的规则可以传入一个key:value的规则表.
+               checkedStyle:none|dot|custom, //选中后显示的类型，默认为none, 需要显示点的用dot，以后如果还有更奇怪的规则可以传入一个key:value的规则表.
+               ratio:1 //算分系数
+               min:0//最小值（如果没有就不要设置该字段)
+               max:0//最大值 (如果没有就不要设置该字段)
            },...]
         }
 
