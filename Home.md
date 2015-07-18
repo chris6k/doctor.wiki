@@ -191,4 +191,5 @@
 |Get	|/sick/info|id|sick |根据id获取病人信息|
 |Post	|/sick/create	|sick	|空|	创建病人信息|
 |Get	|/sick/sickdrug	|sick_id	|list[sickdrug]	|获取病人药物推荐、禁忌列表|
+|Get	|/sick/sickdrugcount	|sick_id	|[{type:'t', count_type:1},...]	|获取病人药物推荐、禁忌药物总数|
 |Post	|/answer/speak	|session(可缺省)， sick_id,doctor_id,name,title, content，pics|redirect|提问、回答|
