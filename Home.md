@@ -188,8 +188,8 @@
 |Post	|/sick/savestatus	|table_type, sick_id, table|sickstatus|保存的结果|
 |Get	|/doctor/hospital	|无|list[hospital]|所有医院|
 |Get	|/doctor/hospitalDoctor	|name|list[hospital_doctor]|医院内医生信息|
-|Get	|/doctor/sickrequest	||list[sick_request]|申请该医生的病患列表|
-|Get	|/doctor/acceptsick	|id, accept||是否接受病患，accept为true则接受，否则不接受|
+|Get	|/doctor/sickrequest	|无|list[sick_request]|申请该医生的病患列表|
+|Get	|/doctor/acceptsick	|id, accept|空|是否接受病患，accept为true则接受，否则不接受|
 |Get	|/sick/info|id|sick |根据id获取病人信息|
 |Post	|/sick/create	|sick	|空|	创建病人信息|
 |Get	|/sick/sickdrug	|sick_id	|list[sickdrug]	|获取病人药物推荐、禁忌列表|
